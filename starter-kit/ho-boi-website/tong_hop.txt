@@ -1,0 +1,8 @@
+# Script: tong_hop.ps1
+# Tac gia: Nguyen Tien Duy
+# Ngay tao: 19/12/2026
+echo "Dang tao bao cao..."
+echo "=== BAO CAO SU CO WEBSITE ===" > logs/tong_hop.txt
+cat logs/access.log | grep "status=404" >> logs/tong_hop.txt
+cat logs/access.log | grep "status=500" | wc -l >> logs/tong_hop.txt
+echo "Hoan thanh!"%     
